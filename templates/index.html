@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Fitness & Nutrition System</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+
+    <h2>AI-Based Intelligent Fitness & Nutrition Recommendation</h2>
+
+    <form action="/result" method="POST">
+
+        <label>Weight (kg):</label><br>
+        <input type="number" step="0.1" name="weight" required><br><br>
+        <label>Height (cm):</label><br>
+<input type="number" name="height" required><br><br>
+
+<label>Age:</label><br>
+<input type="number" name="age" required><br><br>
+
+<label>Gender:</label><br>
+<select name="gender" required>
+    <option value="male">Male</option>
+    <option value="female">Female</option>
+</select><br><br>
+
+<label>Activity Level:</label><br>
+<select name="activity_level" required>
+    <option value="1.2">Sedentary</option>
+    <option value="1.375">Lightly Active</option>
+    <option value="1.55">Moderately Active</option>
+    <option value="1.725">Very Active</option>
+</select><br><br>
+
+        <label>Body Fat Percentage (%):</label><br>
+        <input type="number" step="0.1" name="body_fat" required><br><br>
+
+        <label>Muscle Percentage (%):</label><br>
+        <input type="number" step="0.1" name="muscle" required><br><br>
+
+        <label>Fitness Goal:</label><br>
+        <select name="goal" required>
+            <option value="fat_loss">Fat Loss</option>
+            <option value="muscle_gain">Muscle Gain</option>
+            <option value="maintenance">Maintenance</option>
+        </select><br><br>
+
+        <label>Where is maximum fat accumulated?</label><br>
+        <select name="fat_area" required>
+            <option value="upper">Upper Body</option>
+            <option value="mid">Abdomen / Mid Section</option>
+            <option value="lower">Lower Body</option>
+            <option value="balanced">Balanced</option>
+        </select><br><br>
+
+        <label>Available Ingredients (comma separated):</label><br>
+        <input type="text" name="ingredients" placeholder="e.g. Paneer, Tomato, Egg" required><br><br>
+
+        <button type="submit">Generate Personalized Plan</button>
+
+    </form>
+
+</body>
+</html>
